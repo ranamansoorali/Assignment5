@@ -1,0 +1,6 @@
+---
+- name: Configure Apache on EC2 instance
+  hosts: all
+  become: yes
+  roles:
+    - apache

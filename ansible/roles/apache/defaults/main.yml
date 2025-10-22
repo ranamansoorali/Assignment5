@@ -1,0 +1,5 @@
+---
+# Default variables for Apache role
+apache_port: 81
+apache_document_root: /var/www/html
+apache_server_name: localhost

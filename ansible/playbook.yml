@@ -1,0 +1,7 @@
+---
+- name: Install Node.js on local system
+  hosts: localhost
+  connection: local
+  become: yes
+  roles:
+    - nodejs

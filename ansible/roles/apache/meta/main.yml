@@ -1,0 +1,18 @@
+---
+galaxy_info:
+  author: Assignment5
+  description: Install and configure Apache2 with custom port
+  company: Assignment5
+  license: MIT
+  min_ansible_version: 2.9
+  platforms:
+    - name: Ubuntu
+      versions:
+        - focal
+        - jammy
+  galaxy_tags:
+    - apache
+    - web-server
+    - configuration
+
+dependencies: []

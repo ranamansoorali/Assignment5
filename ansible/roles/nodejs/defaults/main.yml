@@ -1,0 +1,5 @@
+---
+# Default variables for Node.js role
+nodejs_version: "18"
+nodejs_install_npm: true
+nodejs_install_yarn: false
